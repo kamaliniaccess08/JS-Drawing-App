@@ -135,7 +135,7 @@ context.stroke();
 
 
 ## OUTPUT
-![alt text](image.png)
+<img width="1042" height="567" alt="image" src="https://github.com/user-attachments/assets/ca11d5b9-874f-40dd-9fb9-532ffba6dbb9" />
 
 
 ## RESULT
